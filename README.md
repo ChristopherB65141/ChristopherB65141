@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello, I'm ChristopherB65141
 
-<!--
-**ChristopherB65141/ChristopherB65141** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Fixing bugs and making coffee
 
-Here are some ideas to get you started:
+> Hey all 🚀 Database engineer · Dart · conversational Latvian · manga 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `JavaScript`
+- `Ruby`
+- `TypeScript, React & Node.js`
+- `Python & pandas`
+- `Python & Django`
+- side projects
+- CSS
+- 📍 Based in Brazil
+- 💬 Ask me about Python
+- 🌱 Learning Norwegian and Romanian
+- 🔭 Currently building a parser for an obscure format
+- Enjoys meditation and film photography
+- A firm believer in good documentation
+- 📚 Learning C and Zig
+- 🧪 Exploring type systems
+
+_That's all for now — have a great day._
